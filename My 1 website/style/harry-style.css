@@ -1,0 +1,22 @@
+    body {
+        background-color: beige;
+        font-style: italic;
+        text-align: left;
+      }
+    h1 {
+        font-size: 100px;
+        font-family: monospace;
+        text-align: left;
+        border-style: solid;
+        border-color: cadetblue;
+      }
+    li {
+        font-family: cursive;
+      }
+.Aa {
+        font-weight: bold;
+        text-decoration: blueviolet;
+        border-style: dashed;
+        border-color: aquamarine;
+      }
+   

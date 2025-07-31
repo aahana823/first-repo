@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>The Butterfly</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #f9e8d9;
+        background-image: url("Rectangle 1.png");
+        background-size: 90%;
+        background-position: top 250px center;
+        background-repeat: no-repeat;
+        padding: 20px;
+        overflow-x: hidden;
+      }
+      .title {
+        max-width: 100%;
+        /* margin: 0; */
+        padding: 0;
+      }
+      .mainbutterfly {
+        position: absolute;
+        left: 420px;
+        width: 140px;
+        top: 12px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        /* rotate: 15deg; */
+      }
+      .mainbutterfly:hover {
+        animation: floatUpDown 1s ease-in-out infinite alternate;
+        transform: scale(1.05);
+        /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); */
+      }
+      @keyframes floatUpDown {
+        from {
+          transform: scale(1.05) translateY(-5px);
+        }
+        to {
+          transform: scale(1.05) translateY(5px);
+        }
+      }
+      .Rectangle {
+        max-width: 100%;
+        /* position: relative; */
+      }
+      .butterfly1 {
+        position: absolute;
+        left: -360px;
+        width: 680px;
+        top: 520px;
+        /* rotate: 15deg; */
+      }
+      .butterfly2 {
+        position: absolute;
+        right: -320px;
+        width: 720px;
+        top: 800px;
+        /* rotate: 15deg; */
+      }
+      .fool {
+         position: absolute;
+        left: -145px;
+        width: 400px;
+        top: 1645px;
+      }
+      .whole {
+        max-width: 1000px;
+        margin: 0 auto;
+        margin-top: 150px;
+        font-family: "Goudy Bookletter 1911", serif;
+      }
+      .para1 {
+        max-width: 900px;
+        left: 100px;
+      }
+      .para2 {
+        max-width: 700px;
+        left: 100px;
+        text-align: left;
+      }
+      .para3 {
+        max-width: 800px;
+        left: 100px;
+        text-align: justify;
+        display: flex;
+        margin-left: auto;
+        color: white;
+        /* bottom: 10px; */
+      }
+      .box1 {
+        background-color: #d23d57;
+        padding: 20px;
+        margin-left: -200px;
+        border-radius: 20px;
+      }
+      .para4 {
+        max-width: 500px;
+        left: 100px;
+        text-align: justify;
+      }
+      .para5 {
+        max-width: 500px;
+        left: 100px;
+        text-align: justify;
+      }
+      .para6 {
+        max-width: 700px;
+        left: 100px;
+        text-align: justify;
+        display: flex;
+        margin-left: 300px;
+        color: white;
+      }
+      .box2 {
+        background-color: #d23d57;
+        padding: 20px;
+        margin-right: -200px;
+        border-radius: 20px;
+      }
+      .para7 {
+        max-width: 600px;
+        left: 100px;
+        text-align: justify;
+        display: flex;
+        margin-left: auto;
+        /* color: white; */
+        /* bottom: 10px; */
+      }
+      .para8 {
+        max-width: 700px;
+        left: 100px;
+        text-align: justify;
+        margin-left: 200px;
+        font-size: 20px;
+        color: white;
+      }
+      .box3 {
+        background-color: #f58937;
+        padding: 20px;
+        margin-left: -200px;
+        border-radius: 20px;
+      }
+      .para9 {
+        max-width: 800px;
+        left: 100px;
+        text-align: justify;
+      }
+      .para10 {
+        max-width: 700px;
+        left: 100px;
+        text-align: justify;
+        display: flex;
+        margin-left: 300px;
+      }
+      .box4 {
+        background-color: #f58937;
+        padding: 20px;
+        margin-right: -200px;
+        border-radius: 20px;
+      }
+      /* .footer {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+      }
+
+      .footer img {
+        max-width: 100vw;
+      } */
+    </style>
+  </head>
+  <body>
+    <br />
+    <img class="title" src="./title2.png" />
+    <img class="mainbutterfly" src="./mainbutterfly.png" />
+
+    <div class="whole">
+      <img class="butterfly1" src="./Untitled_design-removebg-preview.png" />
+      <img class="butterfly2" src="./Untitled_design-removebg-preview.png" />
+      <img class="fool" src="./fool.png" />
+
+      <p class="para1">
+        There was once a butterfly who wished for a bride, and, as may be
+        supposed, he wanted to choose a very pretty one from among the flowers.
+        He glanced, with a very critical eye, at all the flower-beds, and found
+        that the flowers were seated quietly and demurely on their stalks, just
+        as maidens should sit before they are engaged; but there was a great
+        number of them, and it appeared as if his search would become very
+        wearisome. The butterfly did not like to take too much trouble, so he
+        flew off on a visit to the daisies. The French call this flower
+        "Marguerite," and they say that the little daisy can prophesy.
+      </p>
+      <br />
+      <p class="para2">
+        Lovers pluck off the leaves, and as they pluck each leaf, they ask a
+        question about their lovers; thus: "Does he or she love me?—Ardently?
+        Distractedly? Very much? A little? Not at all?" and so on. Every one
+        speaks these words in his own language. The butterfly came also to
+        Marguerite to inquire, but he did not pluck off her leaves; he pressed a
+        kiss on each of them, for he thought there was always more to be done by
+        kindness.
+      </p>
+      <div class="box1">
+        <br />
+        <br />
+        <br />
+        <br />
+        <p class="para3">
+          Darling Marguerite daisy," he said to her, "you are the wisest woman
+          of all the flowers. Pray tell me which of the flowers I shall choose
+          for my wife. Which will be my bride? When I know, I will fly directly
+          to her, and propose."
+        </p>
+        <p class="para3">
+          But Marguerite did not answer him; she was offended that he should
+          call her a woman when she was only a girl; and there is a great
+          difference. He asked her a second time, and then a third; but she
+          remained dumb, and answered not a word. Then he would wait no longer,
+          but flew away, to commence his wooing at once. It was in the early
+          spring, when the crocus and the snowdrop were in full bloom.
+        </p>
+        <p class="para3">
+          "They are very pretty," thought the butterfly; "charming little
+          lasses; but they are rather formal."
+        </p>
+      </div>
+      <br />
+      <br />
+      <p class="para4">
+        Then, as the young lads often do, he looked out for the elder girls. He
+        next flew to the anemones; these were rather sour to his taste. The
+        violet, a little too sentimental. The lime-blossoms, too small, and
+        besides, there was such a large family of them. The apple-blossoms,
+        though they looked like roses, bloomed to-day, but might fall off
+        to-morrow, with the first wind that blew; and he thought that a marriage
+        with one of them might last too short a time.
+      </p>
+      <br />
+      <br />
+      <p class="para5">
+        The pea-blossom pleased him most of all; she was white and red, graceful
+        and slender, and belonged to those domestic maidens who have a pretty
+        appearance, and can yet be useful in the kitchen. He was just about to
+        make her an offer, when, close by the maiden, he saw a pod, with a
+        withered flower hanging at the end.
+      </p>
+      <br />
+      <div class="box2">
+        <p class="para6">
+          "Who is that?" he asked.
+          <br />
+          <br />
+          "That is my sister," replied the pea-blossom.
+          <br />
+          "Oh, indeed; and you will be like her some day," said he; and he flew
+          away directly, for he felt quite shocked.
+        </p>
+      </div>
+      <p class="para7">
+        A honeysuckle hung forth from the hedge, in full bloom; but there were
+        so many girls like her, with long faces and sallow complexions. No; he
+        did not like her. But which one did he like?
+        <br />
+        <br />
+        Spring went by, and summer drew towards its close; autumn came; but he
+        had not decided. The flowers now appeared in their most gorgeous robes,
+        but all in vain; they had not the fresh, fragrant air of youth. For the
+        heart asks for fragrance, even when it is no longer young; and there is
+        very little of that to be found in the dahlias or the dry
+        chrysanthemums; therefore the butterfly turned to the mint on the
+        ground. You know, this plant has no blossom; but it is sweetness all
+        over,—full of fragrance from head to foot, with the scent of a flower in
+        every leaf.
+        <br />
+        <br />
+        "I will take her," said the butterfly; and he made her an offer. But the
+        mint stood silent and stiff, as she listened to him.
+        <br />
+        <br />
+        At last she said,—"Friendship, if you please; nothing more. I am old,
+        and you are old, but we may live for each other just the same; as to
+        marrying—no; don't let us appear ridiculous at our age."
+      </p>
+      <div class="box3">
+        <p class="para8">
+          And so it happened that the butterfly got no wife at all. He had been
+          too long choosing, which is always a bad plan. And the butterfly
+          became what is called an old bachelor.
+        </p>
+      </div>
+      <p class="para9">
+        It was late in the autumn, with rainy and cloudy weather. The cold wind
+        blew over the bowed backs of the willows, so that they creaked again. It
+        was not the weather for flying about in summer clothes; but fortunately
+        the butterfly was not out in it. He had got a shelter by chance. It was
+        in a room heated by a stove, and as warm as summer. He could exist here,
+        he said, well enough.
+        <br />
+        <br />
+        "But it is not enough merely to exist," said he, "I need freedom,
+        sunshine, and a little flower for a companion."
+        <br />
+        <br />
+        Then he flew against the window-pane, and was seen and admired by those
+        in the room, who caught him, and stuck him on a pin, in a box of
+        curiosities. They could not do more for him.
+        <br />
+        <br />
+        "Now I am perched on a stalk, like the flowers," said the butterfly. "It
+        is not very pleasant, certainly; I should imagine it is something like
+        being married; for here I am stuck fast." And with this thought he
+        consoled himself a little.
+      </p>
+      <div class="box4">
+        <p class="para10">
+          "That seems very poor consolation," said one of the plants in the
+          room, that grew in a pot.
+          <br />
+          <br />
+          "Ah," thought the butterfly, "one can't very well trust these plants
+          in pots; they have too much to do with mankind."
+        </p>
+      </div>
+    </div>
+    <!-- <img class="footer" src="./footer1.png" /> -->
+  </body>
+</html>
